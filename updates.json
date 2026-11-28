@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.20",
+      "date": "2026-11-28",
+      "notes": "מודול חדש: ועדות ותיקי בניין. איתור בקשות להיתר בוועדות התכנון לפי מספר בקשה, תיק בניין, גוש וחלקה או כתובת; כרטיס בקשה עם החלטות, דרישות ומסמכים; מעקב אחרי בקשה, תיק בניין או נכס, עם התראה על כל שינוי. הפניות לאתרי הוועדות איטיות ומוגבלות בכוונה, כדי לא להיחסם.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.20-from-6.0.19.lmu",
+          "size": 28624915,
+          "sha256": "de6a69d6affbd23a6f2972f66697c2bd14401f8b5811ed025ccf26bae2296178",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.20/lawmind-6.0.20-from-6.0.19.lmu",
+          "from": "6.0.19"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.20-from-6.0.18.lmu",
+          "size": 42097015,
+          "sha256": "dccbc985d6258bb5e6d56aa788caf3ea61bc03d4c5668468d0fac1c39446f077",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.20/lawmind-6.0.20-from-6.0.18.lmu",
+          "from": "6.0.18"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.20-from-6.0.17.lmu",
+          "size": 42232547,
+          "sha256": "10e1b8e8474b028c09f3ae2969687fbd51fb5e71e037aa4cc63074cfb9e45f2f",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.20/lawmind-6.0.20-from-6.0.17.lmu",
+          "from": "6.0.17"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.20-full.lmu",
+          "size": 222258821,
+          "sha256": "738727b03c9cd17dd749511ef5bd1488afc23bab81670a6f5f2a7760f91cecf5",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.20/lawmind-6.0.20-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.20-full-user.lmu",
+          "size": 198687044,
+          "sha256": "4049438f21e112c907d05b4030ea052886776fd98f0d5524e36129a8dfec95ea",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.20/lawmind-6.0.20-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.19",
       "date": "2026-11-26",
       "notes": "סרגל: כפתורי החיפוש, המאגרים והפעמון בשורה אחת מיושרת. נספח ייצוג רוכש נבנה על 'נספח שינויים משפטי' של הפרויקט ועם שם היזם. מענה ב\"כ קבלן: הערות שכבר השארת עליהן הערה בשוליים לא נענות שוב. רשימת עסקאות: סימון פרויקטים לתצוגה ולייצוא לאקסל (אחד, כמה או כולם). כרטיסי פרויקט: 'בחר פרויקט' מוצג במלואו. הוסר הכפתור 'בדוק מול נסח טאבו' ממסך עריכת פרויקט. 'משוב ותקלות' בהגדרות.",
@@ -435,6 +481,6 @@
       ]
     }
   ],
-  "issued": "2026-11-26T12:18:41.111660+00:00",
-  "sig": "27fHhYTIHGIIExeWnuk4K1PhFEsCLpb6Dr3a/fvn1fd55aE4B92lDx/RXeTbG9JCFiExfbQic/nNZz+GhxJVDw=="
+  "issued": "2026-11-28T16:32:07.158074+00:00",
+  "sig": "7KceXso3hXKORUkPVSButNJ5Wp5kJrZVD4HN3ngbJVdBIRLUTYfypSbwJpLne8W3TUK3VUPHP1cVcSsL6XkeCQ=="
 }
