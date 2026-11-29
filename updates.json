@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.21",
+      "date": "2026-11-29",
+      "notes": "ועדות ותיקי בניין: לשונית חדשה 'בדיקת תיק בניין' שמפיקה פרוטוקול בקשות לחלקה, כולל חלקות ישנות לפי שרשור קדסטרי, עם מספרי היתר, דרישות ומסמכים, וייצוא ל-Word. נוסף חיפוש לפי שם בעל עניין. חוזים: בדיקת חלקה מול מפ\"י בלחיצה, ואזהרה (לא חוסמת) לפני הפקה כשהחלקה עוד לא רשומה. התראות: מרכז התראות בפעמון: עדכוני גרסה, התראות ועדות ובדיקות חלקה במקום אחד.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.21-from-6.0.20.lmu",
+          "size": 29208736,
+          "sha256": "f7fc54cdcd7e69294f2dcd5f83323079903a712c09b705cf24a8c9302268f109",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.21/lawmind-6.0.21-from-6.0.20.lmu",
+          "from": "6.0.20"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.21-from-6.0.19.lmu",
+          "size": 29599956,
+          "sha256": "044481a1d2578366d411a4d2f88e5d22c40446ba10b739e11dd2a49292fd9807",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.21/lawmind-6.0.21-from-6.0.19.lmu",
+          "from": "6.0.19"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.21-from-6.0.18.lmu",
+          "size": 43067613,
+          "sha256": "c2ee604f9246e1cc119aeb9212d7fa4251594989edc4d0e291698421368252a0",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.21/lawmind-6.0.21-from-6.0.18.lmu",
+          "from": "6.0.18"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.21-full.lmu",
+          "size": 223944619,
+          "sha256": "51c39bb6906f5621b51b4d7695e315a25cfedd842bbf743685e89f568e7c5742",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.21/lawmind-6.0.21-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.21-full-user.lmu",
+          "size": 199643319,
+          "sha256": "d7dd3b080ab59f181b961af790f01b9fc1bbf3f349bb44d0820dc0d87656fe03",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.21/lawmind-6.0.21-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.20",
       "date": "2026-11-28",
       "notes": "מודול חדש: ועדות ותיקי בניין. איתור בקשות להיתר בוועדות התכנון לפי מספר בקשה, תיק בניין, גוש וחלקה או כתובת; כרטיס בקשה עם החלטות, דרישות ומסמכים; מעקב אחרי בקשה, תיק בניין או נכס, עם התראה על כל שינוי. הפניות לאתרי הוועדות איטיות ומוגבלות בכוונה, כדי לא להיחסם.",
@@ -481,6 +527,6 @@
       ]
     }
   ],
-  "issued": "2026-11-28T16:32:07.158074+00:00",
-  "sig": "7KceXso3hXKORUkPVSButNJ5Wp5kJrZVD4HN3ngbJVdBIRLUTYfypSbwJpLne8W3TUK3VUPHP1cVcSsL6XkeCQ=="
+  "issued": "2026-11-29T10:52:39.424010+00:00",
+  "sig": "5D+HNWDdgG4mF8eMMa4lIdHD+wb2lM0le2G1kdQDipokhCAGalT/HRTIsYEp/gG1+KEdOFXW4KxatgA38731Cg=="
 }
