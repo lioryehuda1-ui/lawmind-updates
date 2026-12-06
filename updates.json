@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.23",
+      "date": "2026-12-06",
+      "notes": "קליטת בקשות רכישה: טיפוס הדירה ({{טיפוסדירה}}) נקלט מהדפסת היזם או מקובץ הבקרה, והשדה מוצג בטופס. תבנית רשות שמועלית מהטופס נשמרת בתיקיית הפרויקט ומופקת עם שאר מסמכי העסקה, גם בהפקה מהמייל. תיקון: מספרי ת.ז. רצופים של בני משפחה בספח אינם מסומנים כקריאה שגויה.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.23-from-6.0.22.lmu",
+          "size": 41428006,
+          "sha256": "b29ac7be998f4f35c7a0e790b85b590b0cd0298cbe84241e4bd6b8214f48331d",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.23/lawmind-6.0.23-from-6.0.22.lmu",
+          "from": "6.0.22"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.23-from-6.0.21.lmu",
+          "size": 41571341,
+          "sha256": "97ebba4295f0fab099482597da5bdd3e80f22c37852f9962043932f0b79d9f83",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.23/lawmind-6.0.23-from-6.0.21.lmu",
+          "from": "6.0.21"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.23-from-6.0.20.lmu",
+          "size": 42836812,
+          "sha256": "0bf24f5c77569353ba398544bef524623a78b7b604fbe73db058db23f31a60da",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.23/lawmind-6.0.23-from-6.0.20.lmu",
+          "from": "6.0.20"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.23-full.lmu",
+          "size": 223267685,
+          "sha256": "66366dca809d5a8634ae5adcdff9ff80d046e0786cd63fed972196903428e84d",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.23/lawmind-6.0.23-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.23-full-user.lmu",
+          "size": 200419458,
+          "sha256": "6b712927f70b8fcbeb574ca5addcd5867212e2d18af577fb94f9a49ef33d207e",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.23/lawmind-6.0.23-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.22",
       "date": "2026-12-06",
       "notes": "קליטת בקשות רכישה: דף ההרשמה של היזם גובר על קובץ הבקרה. כשאין במייל קובץ בקרה — כל הפרטים (רוכשים, דירה, תמורה ותשלומים) ממולאים מדף היזם. המדד כבר לא נקלט מהמייל. קריאה שגויה של ת.ז. מצילום כבר לא מוצגת כבן משפחה.",
@@ -573,6 +619,6 @@
       ]
     }
   ],
-  "issued": "2026-12-06T09:44:50.456429+00:00",
-  "sig": "1w+w3MudNzZjUA3Sw17bEYcHo3IZEErgQvVlZ7ITTMuYQZb1gZVUBD2mKlEjL/XJZDNrQx+ihWUx2IYwdqU8BA=="
+  "issued": "2026-12-06T13:08:20.014604+00:00",
+  "sig": "FA2Q71/h49gX8gkW2vRSJiUjrK+qp5iKr+8MH8rIMDiO3IFQGmkJ6T71+7QXJWhwqOmZs3nuduG40OZVsoXlBg=="
 }
