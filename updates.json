@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.24",
+      "date": "2026-12-07",
+      "notes": "טלפון בינלאומי לרוכש זר (+1…) מתקבל בטופס; מספר זיהוי של דרכון מוצג בקומסיין ובחוזה בצורה ##A123##, עם הסולמיות משני הצדדים",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.24-from-6.0.23.lmu",
+          "size": 5303058,
+          "sha256": "dbefd55eb9a6f5f2c4951aaa17ff848d3800dbdfe6dafb474b97d0f4cab726fe",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.24/lawmind-6.0.24-from-6.0.23.lmu",
+          "from": "6.0.23"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.24-from-6.0.22.lmu",
+          "size": 41601785,
+          "sha256": "0b9c340408fe3a3f5cc22b1cc39564c920c579910f25cf86da895e98dde8cbd6",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.24/lawmind-6.0.24-from-6.0.22.lmu",
+          "from": "6.0.22"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.24-from-6.0.21.lmu",
+          "size": 41742200,
+          "sha256": "7138f054131d2a2fbb01ea41ffc08caa997257fde8ea2ebefa5fbac785a30601",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.24/lawmind-6.0.24-from-6.0.21.lmu",
+          "from": "6.0.21"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.24-full.lmu",
+          "size": 223278965,
+          "sha256": "17d76fe102b7a913a2369fc25df302f5a5a434ab0b86c145a9431b4449d5090d",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.24/lawmind-6.0.24-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.24-full-user.lmu",
+          "size": 200416656,
+          "sha256": "4aba198310bf833d2ed9bc5385bf75b4321a2a9774231e6efc9a6e1c615537f9",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.24/lawmind-6.0.24-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.23",
       "date": "2026-12-06",
       "notes": "קליטת בקשות רכישה: טיפוס הדירה ({{טיפוסדירה}}) נקלט מהדפסת היזם או מקובץ הבקרה, והשדה מוצג בטופס. תבנית רשות שמועלית מהטופס נשמרת בתיקיית הפרויקט ומופקת עם שאר מסמכי העסקה, גם בהפקה מהמייל. תיקון: מספרי ת.ז. רצופים של בני משפחה בספח אינם מסומנים כקריאה שגויה.",
@@ -619,6 +665,6 @@
       ]
     }
   ],
-  "issued": "2026-12-06T13:08:20.014604+00:00",
-  "sig": "FA2Q71/h49gX8gkW2vRSJiUjrK+qp5iKr+8MH8rIMDiO3IFQGmkJ6T71+7QXJWhwqOmZs3nuduG40OZVsoXlBg=="
+  "issued": "2026-12-07T07:29:09.613397+00:00",
+  "sig": "foAYefZ5KMrARMCUzxdAK7bSBTqW7t/rXaNaKbCSKglLl2SD1CuhaLDLDMXZLcvsYlcZmIERRLaDQFE13g5yAg=="
 }
