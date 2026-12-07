@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.25",
+      "date": "2026-12-07",
+      "notes": "טבלת השליטה: שורה חדשה נכנסת ראשונה אחרי הכותרות; גיבויים בתיקייה 'גיבויים' שליד הטבלה (30 יום); כשהטבלה פתוחה נשמר עותק עם השורה החדשה; דירה עם רוכש אחר - שורה חדשה ואזהרה במקום דריסה; מועד חתימה לא נכתב בהפקה. תיקון: נתיב שהודבק עם מירכאות.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.25-from-6.0.24.lmu",
+          "size": 18600946,
+          "sha256": "656d03ceb5800ab85ec655f7b50406975ea59cb075f548aef520a3abde57639c",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.25/lawmind-6.0.25-from-6.0.24.lmu",
+          "from": "6.0.24"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.25-from-6.0.23.lmu",
+          "size": 18768859,
+          "sha256": "cf31a4c1cffe03d8f30a2c0bbfef2d0133cc436ea617af74956a400e891f5938",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.25/lawmind-6.0.25-from-6.0.23.lmu",
+          "from": "6.0.23"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.25-from-6.0.22.lmu",
+          "size": 41722131,
+          "sha256": "19a48899df9363f873bc76e19dd91444a964f8fc2dfe082078b198e27da555a7",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.25/lawmind-6.0.25-from-6.0.22.lmu",
+          "from": "6.0.22"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.25-full.lmu",
+          "size": 224017714,
+          "sha256": "647faa5285d7ea2901f4854b62b5abc97a311f6720916527b66a9bd0e4324b4c",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.25/lawmind-6.0.25-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.25-full-user.lmu",
+          "size": 199731807,
+          "sha256": "784cd8dcc88e96b92501f271cbf54416e790f831d20f064b048f7b294711085b",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.25/lawmind-6.0.25-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.24",
       "date": "2026-12-07",
       "notes": "טלפון בינלאומי לרוכש זר (+1…) מתקבל בטופס; מספר זיהוי של דרכון מוצג בקומסיין ובחוזה בצורה ##A123##, עם הסולמיות משני הצדדים",
@@ -665,6 +711,6 @@
       ]
     }
   ],
-  "issued": "2026-12-07T07:29:09.613397+00:00",
-  "sig": "foAYefZ5KMrARMCUzxdAK7bSBTqW7t/rXaNaKbCSKglLl2SD1CuhaLDLDMXZLcvsYlcZmIERRLaDQFE13g5yAg=="
+  "issued": "2026-12-07T09:40:01.573466+00:00",
+  "sig": "Ngczoxo6Z8FVYxaYM2kf13ae8jEYHuaRztYUjwhE7LGBD9b0pLmqSd0ytJaxwY81HliLrSa+iERl/JN7CAdyCw=="
 }
