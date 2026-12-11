@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.26",
+      "date": "2026-12-11",
+      "notes": "יצירת חוזים מאקסל: בזמן ההפקה מוצג ההסכם שמטופל כרגע (שם הרוכש, בניין, דירה, קומה ותבנית), עם פס התקדמות ירוק ואחוזים. רשימת התוצאות מתמלאת תוך כדי, ובסיום מוצג סיכום: כמה הופקו, דולגו ונכשלו.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.26-from-6.0.25.lmu",
+          "size": 18586538,
+          "sha256": "0b7fbad44125b548fdb3aee1790fc9243e9c9b7f746d24c2b800d61994b16845",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.26/lawmind-6.0.26-from-6.0.25.lmu",
+          "from": "6.0.25"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.26-from-6.0.24.lmu",
+          "size": 18702911,
+          "sha256": "d73abdc4f37ff726199ae475386db0a7ec4e8a8e152ca79222d13e7e2c333215",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.26/lawmind-6.0.26-from-6.0.24.lmu",
+          "from": "6.0.24"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.26-from-6.0.23.lmu",
+          "size": 18867334,
+          "sha256": "87c152581cfac01d0a2507d7834db99624661b787e22d89ae4228bd8c61676a0",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.26/lawmind-6.0.26-from-6.0.23.lmu",
+          "from": "6.0.23"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.26-full.lmu",
+          "size": 223314447,
+          "sha256": "2c31808d83fed8b1368e15f993021fa163922913e44b363faa613c636b3a7d47",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.26/lawmind-6.0.26-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.26-full-user.lmu",
+          "size": 200457918,
+          "sha256": "af6ecea0a5df7c5dcc38672fe960665dd0538185fc855a3ff3e0b9d491d92961",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.26/lawmind-6.0.26-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.25",
       "date": "2026-12-07",
       "notes": "טבלת השליטה: שורה חדשה נכנסת ראשונה אחרי הכותרות; גיבויים בתיקייה 'גיבויים' שליד הטבלה (30 יום); כשהטבלה פתוחה נשמר עותק עם השורה החדשה; דירה עם רוכש אחר - שורה חדשה ואזהרה במקום דריסה; מועד חתימה לא נכתב בהפקה. תיקון: נתיב שהודבק עם מירכאות.",
@@ -711,6 +757,6 @@
       ]
     }
   ],
-  "issued": "2026-12-07T09:40:01.573466+00:00",
-  "sig": "Ngczoxo6Z8FVYxaYM2kf13ae8jEYHuaRztYUjwhE7LGBD9b0pLmqSd0ytJaxwY81HliLrSa+iERl/JN7CAdyCw=="
+  "issued": "2026-12-11T08:23:15.879553+00:00",
+  "sig": "hF9LCbMfcgCRGyEU8kgVczygt+WSAMvmZBNphTI5MsSPKEMCrUKwLNYXaTs8ZW6ghu1EoW2Qxnb78xrH0b/QDQ=="
 }
