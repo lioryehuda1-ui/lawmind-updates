@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.27",
+      "date": "2026-12-14",
+      "notes": "מחשב שהרישיון שלו בוטל ננעל גם תוך כדי עבודה, בלי צורך לצאת ולהיכנס. כתובת התמיכה עודכנה במסך הנעילה ובחלון אודות.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.27-from-6.0.26.lmu",
+          "size": 5768229,
+          "sha256": "47254ad4272b36025d01794f58d430cc293400bce5ad28e6c3b6cab5cc479833",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.27/lawmind-6.0.27-from-6.0.26.lmu",
+          "from": "6.0.26"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.27-from-6.0.25.lmu",
+          "size": 19208042,
+          "sha256": "b73f931588ec4766fb7ce20ffc24ca7f39610560b3870813670d6d87aa8d7cdb",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.27/lawmind-6.0.27-from-6.0.25.lmu",
+          "from": "6.0.25"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.27-from-6.0.24.lmu",
+          "size": 19323211,
+          "sha256": "8345ead04313005f69e1bf06f68be7cf0c0b4bd384fb3ae476003f14bb0b2a6f",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.27/lawmind-6.0.27-from-6.0.24.lmu",
+          "from": "6.0.24"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.27-full.lmu",
+          "size": 224985678,
+          "sha256": "564c74ee73790efe3fa207117bba3386eff4e1f4b19fc87bd184d60d13c4731e",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.27/lawmind-6.0.27-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.27-full-user.lmu",
+          "size": 201374100,
+          "sha256": "91c61da6e431ecc10094ac0fabda032624c458695d542258dd171b13f5c34cd6",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.27/lawmind-6.0.27-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.26",
       "date": "2026-12-11",
       "notes": "יצירת חוזים מאקסל: בזמן ההפקה מוצג ההסכם שמטופל כרגע (שם הרוכש, בניין, דירה, קומה ותבנית), עם פס התקדמות ירוק ואחוזים. רשימת התוצאות מתמלאת תוך כדי, ובסיום מוצג סיכום: כמה הופקו, דולגו ונכשלו.",
@@ -757,6 +803,6 @@
       ]
     }
   ],
-  "issued": "2026-12-11T08:23:15.879553+00:00",
-  "sig": "hF9LCbMfcgCRGyEU8kgVczygt+WSAMvmZBNphTI5MsSPKEMCrUKwLNYXaTs8ZW6ghu1EoW2Qxnb78xrH0b/QDQ=="
+  "issued": "2026-12-14T13:17:05.472867+00:00",
+  "sig": "1Fhor2xdQRvB9fZ/9e/DZFkGXdpOYlHJh0ARMeL8G7ldtGTuFzh6CL0sxOXCAa73HEHiT5zruFpMteX+0cXMCQ=="
 }
