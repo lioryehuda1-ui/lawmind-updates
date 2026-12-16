@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.1.0",
+      "date": "2026-12-16",
+      "notes": "• מצב עריכה במודול F: תצוגת דף כמו ב-Word, עריכה במקום ומעבר בין רשימה לעריכה\n• חלונית שיחה עם AI בצד המסך: הצעת נוסח, \"הכנס למסמך\" ו\"בטל\"\n• נוסח ההסכמה לשימוש ב-AI עודכן. יש לאשר אותו פעם אחת בהגדרות ← AI\n• קליטת מכתב הערות בלי עקוב אחר שינויים תוקנה\n• הערות ממכתב בעקוב אחר שינויים נשמרות על שם הצד השני\n• \"נסח תשובה\" בנהלי רישום וברמ\"י: הודעות ספק ברורות יותר ותיקון בשאלת המשך",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.1.0-from-6.0.29.lmu",
+          "size": 25046562,
+          "sha256": "1c2da3022f11b96ddb0e71f582cd212cfcd8ff9ebacae952484e59417ce997ea",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.0/lawmind-6.1.0-from-6.0.29.lmu",
+          "from": "6.0.29"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.1.0-from-6.0.28.lmu",
+          "size": 38647596,
+          "sha256": "0b34a8f35769245e37724fbf3cf64b5499450d0a684fadacc870312e1d4cdf95",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.0/lawmind-6.1.0-from-6.0.28.lmu",
+          "from": "6.0.28"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.1.0-from-6.0.27.lmu",
+          "size": 49013884,
+          "sha256": "c5e795cbd92b98f0f08de2be60e01f6d0ec1d3bdadaf5404b3f703a80917e731",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.0/lawmind-6.1.0-from-6.0.27.lmu",
+          "from": "6.0.27"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.1.0-full.lmu",
+          "size": 221570968,
+          "sha256": "e89ace995fd5d3121a90bf0f3d07081441ac228535b285be38a9ee66b899d949",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.0/lawmind-6.1.0-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.1.0-full-user.lmu",
+          "size": 197990689,
+          "sha256": "40af6e282917babc3721cedd7bf65c318abb8f88bc6b131c4fa4b15b2dc2884c",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.0/lawmind-6.1.0-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.29",
       "date": "2026-12-16",
       "notes": "כפתור 'אחורה' של העכבר עובד בתוכנה. חתימת המייל ופרטי המשרד ניתנים לעריכה בהגדרות. סכום במילים: ו' החיבור רק לפני הרכיב האחרון. התראה כשנקודות המדד ריקות, והשלמת שנה בת שתי ספרות בתאריכי חתימה ומסירה. נוסח הסכמה מעודכן לשימוש ב-AI (יידרש אישור מחדש פעם אחת), ותמיכה במפתחות Gemini חדשים.",
@@ -895,6 +941,6 @@
       ]
     }
   ],
-  "issued": "2026-12-16T13:34:42.787818+00:00",
-  "sig": "ZpR/OcvFrAt4iBKhyhHfEjg9TXIRj6zD60QCvHbiIriVxaXNYaNfmm+RUEmroPZW6SlEIH3Cl3nl5wVX2X3+AQ=="
+  "issued": "2026-12-16T18:46:08.042550+00:00",
+  "sig": "Gprr+tBOgrdN1CfkorJPV/npSleQzUmQkld5YagGGNv5j6qUL8GGT0yZ5JnNFoVyJk/1eqnJnc3gMseTYj2oDw=="
 }
