@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.29",
+      "date": "2026-12-16",
+      "notes": "כפתור 'אחורה' של העכבר עובד בתוכנה. חתימת המייל ופרטי המשרד ניתנים לעריכה בהגדרות. סכום במילים: ו' החיבור רק לפני הרכיב האחרון. התראה כשנקודות המדד ריקות, והשלמת שנה בת שתי ספרות בתאריכי חתימה ומסירה. נוסח הסכמה מעודכן לשימוש ב-AI (יידרש אישור מחדש פעם אחת), ותמיכה במפתחות Gemini חדשים.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.29-from-6.0.28.lmu",
+          "size": 37602757,
+          "sha256": "fa31f3f6278ba2383c208da3bea683ea37a0c8705edbed3f83ff5e3def754e3a",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.29/lawmind-6.0.29-from-6.0.28.lmu",
+          "from": "6.0.28"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.29-from-6.0.27.lmu",
+          "size": 47977203,
+          "sha256": "80a401b3f8f451b7573aa05a89ff8c00fecc64adbc8bc45d68b034a0b9accdd4",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.29/lawmind-6.0.29-from-6.0.27.lmu",
+          "from": "6.0.27"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.29-from-6.0.26.lmu",
+          "size": 49073707,
+          "sha256": "15812df0f5052a1098be77f0ab9299a708430070de744ddfe242a1f60d73deda",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.29/lawmind-6.0.29-from-6.0.26.lmu",
+          "from": "6.0.26"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.29-full.lmu",
+          "size": 220464880,
+          "sha256": "01bc8eeb9cdb1316a675213cfa28f11f2650e6548b84b02cbb568c283da8ae69",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.29/lawmind-6.0.29-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.29-full-user.lmu",
+          "size": 197609914,
+          "sha256": "c3f577aad9c27560baaaaa25e39d4d8b6ffdb2649d4aae95a30e07a256b1b2b1",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.29/lawmind-6.0.29-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.28",
       "date": "2026-12-16",
       "notes": "חלון התוכנה נפתח במסך מלא, והתוכן ממלא את כל החלון כבר בפתיחה. חיזוקי אבטחה ויציבות.",
@@ -849,6 +895,6 @@
       ]
     }
   ],
-  "issued": "2026-12-16T12:05:12.233185+00:00",
-  "sig": "XiqTqhXg2J0AtRZh9tC8jQQRJwB2EIrIoFgJZNVKMCDYga3L1AKXx/EbudC4GP8pX3WhTOXF9aLz2FguwcsJAg=="
+  "issued": "2026-12-16T13:34:42.787818+00:00",
+  "sig": "ZpR/OcvFrAt4iBKhyhHfEjg9TXIRj6zD60QCvHbiIriVxaXNYaNfmm+RUEmroPZW6SlEIH3Cl3nl5wVX2X3+AQ=="
 }
