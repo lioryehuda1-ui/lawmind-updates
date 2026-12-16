@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.0.28",
+      "date": "2026-12-16",
+      "notes": "חלון התוכנה נפתח במסך מלא, והתוכן ממלא את כל החלון כבר בפתיחה. חיזוקי אבטחה ויציבות.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.28-from-6.0.27.lmu",
+          "size": 47931969,
+          "sha256": "1ee0cf1af020ed1912d56ee3b5dc54b41ab7fce6ad3bd1a236cd09e380364525",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.28/lawmind-6.0.28-from-6.0.27.lmu",
+          "from": "6.0.27"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.28-from-6.0.26.lmu",
+          "size": 49032109,
+          "sha256": "678e5ca4993567bc8db69b694d2f0b52d487cb4374855f0e3422544bd4e4b6cd",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.28/lawmind-6.0.28-from-6.0.26.lmu",
+          "from": "6.0.26"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.0.28-from-6.0.25.lmu",
+          "size": 49032104,
+          "sha256": "d3ef9e0cca17cc93bcc8eaa732107c84e73bf035a8999665b9d7cb7a1d1a38c2",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.28/lawmind-6.0.28-from-6.0.25.lmu",
+          "from": "6.0.25"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.0.28-full.lmu",
+          "size": 221098045,
+          "sha256": "48fbb65896e255827e08f1fedfe8f8be0b6625292ed61ffcfe0cae785844e11a",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.28/lawmind-6.0.28-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.0.28-full-user.lmu",
+          "size": 196878787,
+          "sha256": "19a815307329fa4a9082c967881787b5110ed4a6e4665e974fe3c33c67b66389",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.0.28/lawmind-6.0.28-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.0.27",
       "date": "2026-12-14",
       "notes": "מחשב שהרישיון שלו בוטל ננעל גם תוך כדי עבודה, בלי צורך לצאת ולהיכנס. כתובת התמיכה עודכנה במסך הנעילה ובחלון אודות.",
@@ -803,6 +849,6 @@
       ]
     }
   ],
-  "issued": "2026-12-14T13:17:05.472867+00:00",
-  "sig": "1Fhor2xdQRvB9fZ/9e/DZFkGXdpOYlHJh0ARMeL8G7ldtGTuFzh6CL0sxOXCAa73HEHiT5zruFpMteX+0cXMCQ=="
+  "issued": "2026-12-16T12:05:12.233185+00:00",
+  "sig": "XiqTqhXg2J0AtRZh9tC8jQQRJwB2EIrIoFgJZNVKMCDYga3L1AKXx/EbudC4GP8pX3WhTOXF9aLz2FguwcsJAg=="
 }
