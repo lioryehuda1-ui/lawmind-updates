@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.1.1",
+      "date": "2026-12-17",
+      "notes": "• שיחה חופשית עם AI במודול F, גם בלי לסמן פריט במסמך\n• כפתורי הכותרת מוצגים בלבן\n• נספח השינויים מטעם הרוכש: שיוך מדויק יותר של הערות לסעיפים, כולל נספחים בהסכמי PDF, וסימון \"עוגן בספק\" כשיש יותר מסעיף מתאים אחד\n• כותרת הנספח נלקחת מהמבוא של ההסכם הנוכחי, והנוסח מותאם להסכם\n• פריט חדש בצ׳קליסט: מכירה לפני היתר",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.1.1-from-6.1.0.lmu",
+          "size": 24717550,
+          "sha256": "9e9375f0ccaf195eae4340d78177b21002beaff2a365e244fce4b2baf85a220e",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.1/lawmind-6.1.1-from-6.1.0.lmu",
+          "from": "6.1.0"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.1.1-from-6.0.29.lmu",
+          "size": 25418167,
+          "sha256": "1e25ba0e7814227d6836d4ac010ef1b0e163d1ab8111c53c5eb5fb67f5dc7a96",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.1/lawmind-6.1.1-from-6.0.29.lmu",
+          "from": "6.0.29"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.1.1-from-6.0.28.lmu",
+          "size": 39018308,
+          "sha256": "cfa170b892660428f075db508150d86f15e912e22c17df35a8cc9eb05c76fd73",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.1/lawmind-6.1.1-from-6.0.28.lmu",
+          "from": "6.0.28"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.1.1-full.lmu",
+          "size": 220926738,
+          "sha256": "62790fa14a098742db304f2be88c132bdd667d77f2bbad5321164b0c8f694969",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.1/lawmind-6.1.1-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.1.1-full-user.lmu",
+          "size": 197370977,
+          "sha256": "237ae45fa3d91800323090a15c43df4a3f14fd4e7b01a196aa42b7d8699ff826",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.1.1/lawmind-6.1.1-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.1.0",
       "date": "2026-12-16",
       "notes": "• מצב עריכה במודול F: תצוגת דף כמו ב-Word, עריכה במקום ומעבר בין רשימה לעריכה\n• חלונית שיחה עם AI בצד המסך: הצעת נוסח, \"הכנס למסמך\" ו\"בטל\"\n• נוסח ההסכמה לשימוש ב-AI עודכן. יש לאשר אותו פעם אחת בהגדרות ← AI\n• קליטת מכתב הערות בלי עקוב אחר שינויים תוקנה\n• הערות ממכתב בעקוב אחר שינויים נשמרות על שם הצד השני\n• \"נסח תשובה\" בנהלי רישום וברמ\"י: הודעות ספק ברורות יותר ותיקון בשאלת המשך",
@@ -941,6 +987,6 @@
       ]
     }
   ],
-  "issued": "2026-12-16T18:46:08.042550+00:00",
-  "sig": "Gprr+tBOgrdN1CfkorJPV/npSleQzUmQkld5YagGGNv5j6qUL8GGT0yZ5JnNFoVyJk/1eqnJnc3gMseTYj2oDw=="
+  "issued": "2026-12-18T06:42:05.278340+00:00",
+  "sig": "//ylLp3bLG/MLumxXdPvVK4mI/IlufJ7obZ0dp3pbzHoW0MEC0JYX9kMlzvkeaEwxRPAROu61x5RvLf0WjNhCQ=="
 }
