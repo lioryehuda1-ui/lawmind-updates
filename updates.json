@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.3.0",
+      "date": "2026-12-23",
+      "notes": "גרסה 6.3.0: שיחה חופשית בכל מסך (מודול F, רישום, רמ\"י, חיפוש מאוחד ועוזר מסמכי הפרויקט) עם הפניות מאומתות לסעיפים, רמות התממה שהמשרד קובע ומסך הסכמה מעודכן; הסכם מכר שלם נשלח במלואו; הפקת חוזים בטוחה יותר (שם קובץ ארוך מתקצר עם אזהרה, טופס נפתח ריק, שאלות אישור לדירה אחרת או לשדות ריקים, בודק חוזה מורחב עם פחות התראות שווא); הפקה מרובה מאקסל מדויקת יותר: מזהה בלי שם, הרצה שנכשלה כולה, ת\"ז שאיבדה אפסים, אזהרה על לוח תשלומים שלא הופק וקובץ xls נדחה בהודעה ברורה; התממה מחוזקת (מספרי דירה, חניה ומחסן, כולל שינוי מערך לערך; אימות מסמכים ציבוריים בשרת); אבטחה ורישוי מחוזקים; גיבוי אוטומטי מוצפן עם שחזור (נשמר עד 7 ימים); מדיניות AI למשרד ותצוגה מקדימה של מה שנשלח; שיפורי הצעות מענה ולמד מקובץ במודול F.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.3.0-from-6.1.1.lmu",
+          "size": 40757268,
+          "sha256": "916c3d7f5204eabdbf7a6a337784279f1406b62c25f338e0538b48eaf97aa95e",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.3.0/lawmind-6.3.0-from-6.1.1.lmu",
+          "from": "6.1.1"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.3.0-from-6.1.0.lmu",
+          "size": 41215882,
+          "sha256": "38be5ca39ddf39d9e1ec58d2ea8d176962fccf598bcfc6612a19767e0d700769",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.3.0/lawmind-6.3.0-from-6.1.0.lmu",
+          "from": "6.1.0"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.3.0-from-6.0.29.lmu",
+          "size": 41642137,
+          "sha256": "76f6f12463b3e0b5f2183c469613cb28ad93b94ebfad333c1b439f3ea9400376",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.3.0/lawmind-6.3.0-from-6.0.29.lmu",
+          "from": "6.0.29"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.3.0-full.lmu",
+          "size": 222013999,
+          "sha256": "c6b709e459c18f245bb1fb2bc4a7f1b42359ae9bca1e80b035c1093d418160ea",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.3.0/lawmind-6.3.0-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.3.0-full-user.lmu",
+          "size": 199148626,
+          "sha256": "ae1b22a97d109ab89b2badefe4696b4fd063b6b206e39b0915b6873339b83625",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.3.0/lawmind-6.3.0-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.1.1",
       "date": "2026-12-17",
       "notes": "• שיחה חופשית עם AI במודול F, גם בלי לסמן פריט במסמך\n• כפתורי הכותרת מוצגים בלבן\n• נספח השינויים מטעם הרוכש: שיוך מדויק יותר של הערות לסעיפים, כולל נספחים בהסכמי PDF, וסימון \"עוגן בספק\" כשיש יותר מסעיף מתאים אחד\n• כותרת הנספח נלקחת מהמבוא של ההסכם הנוכחי, והנוסח מותאם להסכם\n• פריט חדש בצ׳קליסט: מכירה לפני היתר",
@@ -987,6 +1033,6 @@
       ]
     }
   ],
-  "issued": "2026-12-18T06:42:05.278340+00:00",
-  "sig": "//ylLp3bLG/MLumxXdPvVK4mI/IlufJ7obZ0dp3pbzHoW0MEC0JYX9kMlzvkeaEwxRPAROu61x5RvLf0WjNhCQ=="
+  "issued": "2026-12-23T22:07:51.758869+00:00",
+  "sig": "IMJ1yTmT4DlTNWCmpQJUvh18gC4pQW8fz7b7BBW+leP16sfH1mL05IGeJx5Lhze0CGMB4QtHM0e08+gyqwSrBA=="
 }
