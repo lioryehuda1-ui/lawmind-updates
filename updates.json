@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.4.1",
+      "date": "2026-12-24",
+      "notes": "גרסה 6.4.1: תיקון בהפקה: סימון ההפקה בקובץ החוזה לא נכשל בנתיב ארוך (250–259 תווים), ובהפקה מהירה מוצגת הודעה ברורה כשהנתיב בתיקיית היעד ארוך מדי; מודולי ההפקה המהירה מוגנים כקוד מקומפל.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.4.1-from-6.4.0.lmu",
+          "size": 19117407,
+          "sha256": "d8c6ccec7f0017272e38385c89025a43e76483543708b734836fbbe83dca2967",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.1/lawmind-6.4.1-from-6.4.0.lmu",
+          "from": "6.4.0"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.4.1-from-6.3.0.lmu",
+          "size": 19361592,
+          "sha256": "878ff54886555d63b0cd0e6e72083375359f6200c225a22d5b28857f2864d474",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.1/lawmind-6.4.1-from-6.3.0.lmu",
+          "from": "6.3.0"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.4.1-from-6.1.1.lmu",
+          "size": 40990482,
+          "sha256": "f6a29d215b8798dc0da6ab97305910132e9016eeac96f8c697c2c4f1d8526b3b",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.1/lawmind-6.4.1-from-6.1.1.lmu",
+          "from": "6.1.1"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.4.1-full.lmu",
+          "size": 222927056,
+          "sha256": "6bfae2cc939cbe342b02a1f81705e5e4e02e86f01c86bb0f85a90b5eb29abd74",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.1/lawmind-6.4.1-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.4.1-full-user.lmu",
+          "size": 198662588,
+          "sha256": "a7b33a81946c04dfd6e9d8fbef9375079daac214912fb437af7a6cdbedbf094f",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.1/lawmind-6.4.1-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.4.0",
       "date": "2026-12-24",
       "notes": "גרסה 6.4.0: מסך חדש \"הפקה מהירה\" לימי בחירת דירות (טעינה מראש של תמהיל ורשימת זוכים, הזנת ת\"ז, בניין, דירה ומועד, כרטיס השוואה, הפקה במחשב והעתקה לתיקיית היעד עם \"נסה להעתיק שוב\", ייצוא סוף יום); מועד החתימה בחוזה בלי שעה, גם בפורמטים \"שעה 14:30\" ו-\"14.30\"; כתובת ריקה לא משאירה \"מרח'\" תלוי ולא שורה ריקה בחוזה; אחרי סגירה ופתיחה טיוטת יצירת חוזים לא מוצגת במסך הבית.",
@@ -1079,6 +1125,6 @@
       ]
     }
   ],
-  "issued": "2026-12-24T01:45:58.491991+00:00",
-  "sig": "gANhPa1jHfe0M82G592/sVH9dwrpabjhqvfKlybbXXwzUTj/n/pwAjn5raf13kLZ5cPJGFjzDqsaAghLSGMDAg=="
+  "issued": "2026-12-24T12:52:54.698959+00:00",
+  "sig": "Hlo3RGPUXK3UvgfSDlWgmrQNz33i0rOdAPO9h5fQGeToo5P0niClYLCqq9HZOItejhneDQhrh7cztlWVzcadDg=="
 }
