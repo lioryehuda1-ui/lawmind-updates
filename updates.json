@@ -3,6 +3,52 @@
   "schema": 1,
   "releases": [
     {
+      "version": "6.4.0",
+      "date": "2026-12-24",
+      "notes": "גרסה 6.4.0: מסך חדש \"הפקה מהירה\" לימי בחירת דירות (טעינה מראש של תמהיל ורשימת זוכים, הזנת ת\"ז, בניין, דירה ומועד, כרטיס השוואה, הפקה במחשב והעתקה לתיקיית היעד עם \"נסה להעתיק שוב\", ייצוא סוף יום); מועד החתימה בחוזה בלי שעה, גם בפורמטים \"שעה 14:30\" ו-\"14.30\"; כתובת ריקה לא משאירה \"מרח'\" תלוי ולא שורה ריקה בחוזה; אחרי סגירה ופתיחה טיוטת יצירת חוזים לא מוצגת במסך הבית.",
+      "packages": [
+        {
+          "kind": "patch",
+          "file": "lawmind-6.4.0-from-6.3.0.lmu",
+          "size": 19151330,
+          "sha256": "0117f4541f94c4fb772dc2014b4db523b53a5ecc045b9f8716d4cc05464f97a4",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.0/lawmind-6.4.0-from-6.3.0.lmu",
+          "from": "6.3.0"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.4.0-from-6.1.1.lmu",
+          "size": 40897835,
+          "sha256": "1ad92cb3f387788b3634deee2db156a8cf11b0dcf969480e728455778374363a",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.0/lawmind-6.4.0-from-6.1.1.lmu",
+          "from": "6.1.1"
+        },
+        {
+          "kind": "patch",
+          "file": "lawmind-6.4.0-from-6.1.0.lmu",
+          "size": 41356707,
+          "sha256": "92fefe631edcb2d4da5d488d918397060727e0f9d5fd89e7da4f111e25db7c80",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.0/lawmind-6.4.0-from-6.1.0.lmu",
+          "from": "6.1.0"
+        },
+        {
+          "kind": "full",
+          "file": "lawmind-6.4.0-full.lmu",
+          "size": 222113953,
+          "sha256": "eb1be18f73e2e10ec05a4ba2f7a0b594f43412e9d814df63090f19facb284601",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.0/lawmind-6.4.0-full.lmu"
+        },
+        {
+          "kind": "full_user",
+          "file": "lawmind-6.4.0-full-user.lmu",
+          "size": 199251823,
+          "sha256": "a4530214994b4b7ca71d5b97782e2e8612588accf70c0d3f3652c41ceaf5b347",
+          "url": "https://github.com/lioryehuda1-ui/lawmind-updates/releases/download/v6.4.0/lawmind-6.4.0-full-user.lmu"
+        }
+      ],
+      "channel": "stable"
+    },
+    {
       "version": "6.3.0",
       "date": "2026-12-23",
       "notes": "גרסה 6.3.0: שיחה חופשית בכל מסך (מודול F, רישום, רמ\"י, חיפוש מאוחד ועוזר מסמכי הפרויקט) עם הפניות מאומתות לסעיפים, רמות התממה שהמשרד קובע ומסך הסכמה מעודכן; הסכם מכר שלם נשלח במלואו; הפקת חוזים בטוחה יותר (שם קובץ ארוך מתקצר עם אזהרה, טופס נפתח ריק, שאלות אישור לדירה אחרת או לשדות ריקים, בודק חוזה מורחב עם פחות התראות שווא); הפקה מרובה מאקסל מדויקת יותר: מזהה בלי שם, הרצה שנכשלה כולה, ת\"ז שאיבדה אפסים, אזהרה על לוח תשלומים שלא הופק וקובץ xls נדחה בהודעה ברורה; התממה מחוזקת (מספרי דירה, חניה ומחסן, כולל שינוי מערך לערך; אימות מסמכים ציבוריים בשרת); אבטחה ורישוי מחוזקים; גיבוי אוטומטי מוצפן עם שחזור (נשמר עד 7 ימים); מדיניות AI למשרד ותצוגה מקדימה של מה שנשלח; שיפורי הצעות מענה ולמד מקובץ במודול F.",
@@ -1033,6 +1079,6 @@
       ]
     }
   ],
-  "issued": "2026-12-23T22:07:51.758869+00:00",
-  "sig": "IMJ1yTmT4DlTNWCmpQJUvh18gC4pQW8fz7b7BBW+leP16sfH1mL05IGeJx5Lhze0CGMB4QtHM0e08+gyqwSrBA=="
+  "issued": "2026-12-24T01:45:58.491991+00:00",
+  "sig": "gANhPa1jHfe0M82G592/sVH9dwrpabjhqvfKlybbXXwzUTj/n/pwAjn5raf13kLZ5cPJGFjzDqsaAghLSGMDAg=="
 }
